@@ -1,0 +1,4 @@
+interface:
+  display_name: "Hello CTO"
+  short_description: "Technical decisions, launch checks, and developer briefs"
+  default_prompt: "Use $hello-cto to turn my goal into a clear outcome, inspect this project, and show the next verified step."

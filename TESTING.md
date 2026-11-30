@@ -6,11 +6,11 @@ This version updates the handoff instructions to read the connected server's cur
 
 ## Verification
 
-- Package validation: pending.
-- Install commands: pending clean-directory verification.
-- Codex skill discovery and behavioral check: pending.
+- Package validation: passed the skill validator, relative-link check, file allowlist and credential-pattern scan.
+- Install commands: both documented skill directories passed clean anonymous clones of this public repository; the skill and reference resolved correctly.
+- Codex skill discovery and behavioral check: passed on Codex CLI 0.171.0-alpha.13.2 in a fresh synthetic project. It loaded v0.3.0, reproduced blocked-storage navigation, and returned a grounded brief with acceptance checks and exclusions. No files were changed or external services contacted by that fixture test.
 - Claude Code runtime test: not yet performed on an authenticated Claude Code client.
-- Live unpaid quote: pending. A previous integration test returned a pricing-service 503. Do not present that attempt as a successful quote.
+- Live unpaid quote: blocked at customer authentication on November 30. The live server was reachable, but its authorization page rejected the active account because MCP connections require a customer account. No draft or charge was created in this attempt. A prior November 18 attempt returned a pricing-service 503. Neither attempt verifies live quote success.
 
 ## Test before sharing broadly
 
